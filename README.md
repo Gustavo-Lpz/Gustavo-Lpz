@@ -1,16 +1,59 @@
-## Hi there 👋
+# 👋 Hola, soy Gustavo López
 
-<!--
-**Gustavo-Lpz/Gustavo-Lpz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Desarrollador Full Stack Jr enfocado en el stack MEAN (MongoDB, Express, Angular, Node.js)
 
-Here are some ideas to get you started:
+## 👨‍💻 Tecnologías que uso
+![Angular](https://img.shields.io/badge/Angular-red?logo=angular)
+![Node.js](https://img.shields.io/badge/Node.js-green?logo=node.js)
+![MongoDB](https://img.shields.io/badge/MongoDB-darkgreen?logo=mongodb)
+![TypeScript](https://img.shields.io/badge/TypeScript-blue?logo=typescript)
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Sobre mí
+
+Soy desarrollador en formación con experiencia construyendo aplicaciones web completas, incluyendo autenticación con JWT, consumo de APIs REST y operaciones CRUD.
+
+Me interesa especializarme en desarrollo frontend con Angular y seguir creciendo como Full Stack Developer.
+
+---
+
+## 🛠️ Tecnologías
+
+* Angular
+* TypeScript
+* Node.js
+* Express
+* MongoDB
+* HTML / CSS
+* Git & GitHub
+
+---
+
+## 💻 Proyectos destacados
+
+### 🛒 Ecommerce Full Stack
+
+Aplicación web con carrito de compras, autenticación con JWT y consumo de API REST.
+
+🔗 https://github.com/Gustavo-Lpz
+
+---
+
+### 🧾 Sistema POS
+
+Sistema de gestión de productos con operaciones CRUD e integración con MongoDB.
+
+🔗 https://github.com/Gustavo-Lpz
+
+---
+
+## 📫 Contacto
+
+* LinkedIn: https://www.linkedin.com/in/gustavo-adolfo-lopez-delgado-764a3a3b7
+* Email: [hust_mw2000@hotmail.com](mailto:hust_mw2000@hotmail.com)
+
+---
+
+## 🚀 Objetivo
+
+Busco mi primera oportunidad como desarrollador para aplicar mis conocimientos, aprender en un entorno profesional y aportar valor desde el inicio.
